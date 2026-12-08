@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Optimal outrigger levels for wind drift in tall buildings: code and data"
+authors:
+  - family-names: Praphaphankul
+    given-names: Nitipong
+  - family-names: Thongchom
+    given-names: Chanachai
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
