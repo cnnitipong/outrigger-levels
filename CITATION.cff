@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper and this repository."
-title: "Optimal outrigger levels for wind drift in tall buildings: code and data"
+title: "outrigger-levels: code and data for exact placement of rigid outriggers in tall buildings"
 authors:
   - family-names: Praphaphankul
     given-names: Nitipong

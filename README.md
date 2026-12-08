@@ -1,6 +1,6 @@
-# Optimal outrigger levels for wind drift in tall buildings
+# Exact placement of rigid outriggers in tall buildings
 
-Code and data for the paper *Optimal outrigger levels for wind drift in tall buildings and the cost of placing outriggers on mechanical floors* (N. Praphaphankul and C. Thongchom, submitted to the Journal of Building Engineering).
+Code and data for the paper *Exact placement of rigid outriggers in tall buildings by dynamic programming: optimal levels for wind drift and the cost of mechanical-floor constraints* (N. Praphaphankul and C. Thongchom, submitted to the Journal of Building Engineering).
 
 The paper proves that, for rigid outriggers on any tapered core, the reduction in top drift is a sum over consecutive outriggers, so the optimal levels follow exactly from a dynamic program in O(N^2 k) operations. It then measures how flat the optimum is, what restricting outriggers to mechanical floors costs, how built towers compare, and checks the chosen levels on three-dimensional shell models in OpenSees.
 
