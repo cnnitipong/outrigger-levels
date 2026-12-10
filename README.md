@@ -18,7 +18,7 @@ pip install -r requirements.txt
 |---|---|
 | `continuum/` | Compatibility model of the 72-storey benchmark B72 (`model.py`), tapered-core model and the exact dynamic program (`tapered.py`), planar finite-element check (`fe_model.py`), benchmark results (`compute_theory.py`), Jin Mao planar case (`case_jinmao.py`) |
 | `data/` | Results written by the `continuum/` scripts |
-| `checks/` | Tolerances and constraint costs, dependence on the stiffness ratio, dynamic program against enumeration, base moment, run time and heuristic search, peak inter-storey drift; each writes the JSON file of the same name |
+| `checks/` | Tolerances and constraint costs, dependence on the stiffness ratio, dynamic program against enumeration, base moment, run time and heuristic search, peak inter-storey drift; each writes the JSON file of the same name; sizes and levels under a cost cap (`check_costcap.py`, searches in `continuum/solvers_joint.py`) |
 | `survey/` | As-built outrigger levels of three towers over 72 assumed profiles |
 | `opensees/` | Three-dimensional OpenSees shell models (B72, realistic tower, Jin Mao), the studies that analyse them, and the figure scripts |
 | `graphical_abstract.py` | Graphical abstract |
@@ -40,6 +40,7 @@ pip install -r requirements.txt
 | Figs. 8, 9 (3D B72) | `opensees/verify.py`, `opensees/study.py`, `opensees/make_plots.py` | `opensees/verify_3d.json`, `opensees/results_3d.json` | about 30 min on 8 cores |
 | Figs. 10, 11 (realistic tower, stresses) | `opensees/study_tower.py`, `opensees/make_tower_plots.py`, `opensees/make_stress_plots.py` | `opensees/results_tower.json`, `opensees/stress_check.json` | about 90 min |
 | Fig. 12, Table 6 (Jin Mao 3D) | `opensees/study_jinmao.py`, `opensees/make_jinmao_plots.py` | `opensees/results_jinmao.json` | about 20 min |
+| Figs. 13, 14, Table 7 (sizes and levels under a cost cap, Section 6) | `checks/check_costcap.py`, `opensees/study_costcap.py`, then `checks/check_costcap.py --shell`, `checks/fig_costcap.py`, `checks/audit_costcap.py` | `checks/costcap.json`, `opensees/results_costcap.json` | about 40 min, and 75 min on 8 cores for the 22,850 shell analyses |
 
 Run every script from the repository root, for example `python checks/check_alpha_generality.py`. The OpenSees studies use all processor cores. Figure scripts write to `figures/`.
 
