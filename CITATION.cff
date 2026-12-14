@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "outrigger-levels: code and data for exact placement of rigid outriggers in tall buildings"
+authors:
+  - family-names: Praphaphankul
+    given-names: Nitipong
+  - family-names: Thongchom
+    given-names: Chanachai
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT

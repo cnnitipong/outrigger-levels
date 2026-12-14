@@ -1,0 +1,24 @@
+{
+ "step_x1": {
+  "positive_pairs": 0,
+  "max_gamma": -0.07648454300019085
+ },
+ "step_x2": {
+  "positive_pairs": 0,
+  "max_gamma": -0.030242453607935413
+ },
+ "step_x5": {
+  "positive_pairs": 0,
+  "max_gamma": -0.008490040867803403
+ },
+ "step_x10": {
+  "positive_pairs": 118,
+  "max_gamma": 0.002948615268704338
+ },
+ "step_x30": {
+  "positive_pairs": 693,
+  "max_gamma": 0.011744454228352796
+ },
+ "beta015_pair_vs_lowest_alone_pct": 13.221825094867759,
+ "beta015_range_over_upper_level_pct": 5.198275011994781
+}
