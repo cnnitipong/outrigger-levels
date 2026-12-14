@@ -1,6 +1,6 @@
 # Exact placement of rigid outriggers in tall buildings
 
-Analysis code, data and results for the paper *Exact placement of rigid outriggers in tall buildings by dynamic programming: optimal levels for wind drift and the cost of mechanical-floor constraints* (N. Praphaphankul and C. Thongchom, submitted to the Journal of Building Engineering).
+Analysis code, data and results for the paper *Exact placement of rigid outriggers in tall buildings by dynamic programming: optimal levels for wind drift and the cost of mechanical-floor constraints* (N. Praphaphankul, C. Khosakitchalert and C. Thongchom, submitted to the Journal of Building Engineering).
 
 For rigid outriggers on any tapered core, the reduction in top drift is a sum over consecutive outriggers, so the optimal levels follow exactly from a dynamic program in O(N^2 k) operations. The repository holds that method, the models it was checked against, and the results of every study in the paper, so that the method can be applied to another building and the results can be compared with other methods.
 
